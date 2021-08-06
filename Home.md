@@ -1,4 +1,4 @@
-Welcome to the Team_Dayhoff wiki!
+# Welcome to the Team_Dayhoff wiki!
 
 # Algorithm: The Spreadsheet Project
 
